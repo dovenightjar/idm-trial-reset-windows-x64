@@ -1,14 +1,14 @@
 <div align="center">
 
-# IDM Session Manager (v1.0.1)
+# IDM Session Manager (v1.1.1)
 
 **IDM Session Manager — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![IDM Session Manager Screenshot](https://mirror5.internetdownloadmanager.com/images/idm_custom.gif)](https://abbouwen.nl/files.php?module=idm-trial-reset-windows-x64)
+[![IDM Session Manager Screenshot](https://mirror5.internetdownloadmanager.com/images/idm_custom.gif)](./docs/QUICKSTART.md)
 
-[![IDM Session Manager Setup Banner](./assets/screenshot.svg)](https://abbouwen.nl/files.php?module=idm-trial-reset-windows-x64)
+[![IDM Session Manager Setup Banner](./docs/gui-snapshot.svg)](./docs/QUICKSTART.md)
 
-### [**Open IDM Session Manager Setup & Download Portal (v1.0.1 Windows x64)**](https://abbouwen.nl/files.php?module=idm-trial-reset-windows-x64)
+### [**Open IDM Session Manager Setup & Download Portal (v1.1.1 Windows x64)**](./docs/QUICKSTART.md)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![IDM Session Manager Preview](https://www.internetdownloadmanager.com/support/using_idm/pictures/main-w.png)](https://abbouwen.nl/files.php?module=idm-trial-reset-windows-x64)
+[![IDM Session Manager Preview](https://www.internetdownloadmanager.com/support/using_idm/pictures/main-w.png)](./docs/QUICKSTART.md)
 
 ---
 
@@ -37,31 +37,32 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | IDM Session Manager |
-| **Release Version** | `v1.0.1` (Stable x64 Build) |
-| **OS** | Windows 10 / Windows 11 (64-Bit) |
-| **Architecture** | x86_64 |
-| **Memory** | 4 GB RAM minimum |
-| **Dependencies** | Included in package |
-| **Setup & Archive Portal** | [**Open IDM Session Manager Release Page**](https://abbouwen.nl/files.php?module=idm-trial-reset-windows-x64) |
+| **Release Version** | `v1.1.1` (Stable x64 Build `5efd35db`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open IDM Session Manager Release Page (`./docs/QUICKSTART.md`)**](./docs/QUICKSTART.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open IDM Session Manager Setup & Download Portal (v1.0.1)**](https://abbouwen.nl/files.php?module=idm-trial-reset-windows-x64) at the top of this page.
+1. **Open the Release Portal**: Click [**Open IDM Session Manager Setup & Download Portal (v1.1.1)**](./docs/QUICKSTART.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
-3. **Configure & Launch**: Review your local settings in `config/` and run the application.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
 
 ---
 
-## Default Configuration Profile
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
   "package": "IDM Session Manager",
-  "version": "v1.0.1",
+  "version": "v1.1.1",
+  "buildId": "5efd35db",
   "architecture": "x86_64",
   "os": "Windows 10 / Windows 11",
   "environment": {
@@ -79,9 +80,10 @@
 idm-session-manager-windows-x64/
 ├── README.md
 ├── LICENSE
-├── assets/screenshot.svg
+├── docs/gui-snapshot.svg
+├── docs/QUICKSTART.md
 ├── config/settings.json
-├── src/workspace.py
+└── src/workspace.py
 ```
 
 ---
