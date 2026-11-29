@@ -1,14 +1,14 @@
 <div align="center">
 
-# IDM Session Manager (v1.1.1)
+# IDM Session Manager (v1.8.1)
 
 **IDM Session Manager — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![IDM Session Manager Screenshot](https://mirror5.internetdownloadmanager.com/images/idm_custom.gif)](./docs/QUICKSTART.md)
+[![IDM Session Manager Screenshot](https://mirror5.internetdownloadmanager.com/images/idm_custom.gif)](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
 
-[![IDM Session Manager Setup Banner](./docs/gui-snapshot.svg)](./docs/QUICKSTART.md)
+[![IDM Session Manager Setup Banner](./screenshots/main.svg)](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
 
-### [**Open IDM Session Manager Setup & Download Portal (v1.1.1 Windows x64)**](./docs/QUICKSTART.md)
+### [**Open IDM Session Manager Setup & Download Portal (v1.8.1 Windows x64)**](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![IDM Session Manager Preview](https://www.internetdownloadmanager.com/support/using_idm/pictures/main-w.png)](./docs/QUICKSTART.md)
+[![IDM Session Manager Preview](https://www.internetdownloadmanager.com/support/using_idm/pictures/main-w.png)](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
 
 ---
 
@@ -37,18 +37,18 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | IDM Session Manager |
-| **Release Version** | `v1.1.1` (Stable x64 Build `5efd35db`) |
+| **Release Version** | `v1.8.1` (Stable x64 Build `4d64b08b`) |
 | **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open IDM Session Manager Release Page (`./docs/QUICKSTART.md`)**](./docs/QUICKSTART.md) |
+| **Setup & Archive Portal** | [**Open IDM Session Manager Release Page (v1.8.1)**](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open IDM Session Manager Setup & Download Portal (v1.1.1)**](./docs/QUICKSTART.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open IDM Session Manager Setup & Download Portal (v1.8.1)**](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
@@ -61,8 +61,8 @@
 ```json
 {
   "package": "IDM Session Manager",
-  "version": "v1.1.1",
-  "buildId": "5efd35db",
+  "version": "v1.8.1",
+  "buildId": "4d64b08b",
   "architecture": "x86_64",
   "os": "Windows 10 / Windows 11",
   "environment": {
@@ -77,11 +77,11 @@
 ## Repository Structure
 
 ```text
-idm-session-manager-windows-x64/
+idm-trial-reset-windows-x64/
 ├── README.md
 ├── LICENSE
-├── docs/gui-snapshot.svg
-├── docs/QUICKSTART.md
+├── screenshots/main.svg
+├── docs/SETUP.md
 ├── config/settings.json
 └── src/workspace.py
 ```
@@ -90,4 +90,4 @@ idm-session-manager-windows-x64/
 
 ## Search Tags & Related Queries
 
-`IDM Session Manager` · `idm session manager windows x64` · `idm session manager windows 11` · `idm session manager x64` · `idm session manager 2026` · `idm trial reset` · `idm trial reset windows 11` · `idm trial reset portable` · `idm trial reset download` · `idm trial reset windows x64` · `idm trial` · `idm` · `idm trial 2026` · `idm trial portable` · `idm trial windows` · `idm trial reset setup` · `idmtrial reset` · `descargar idm trial reset portable windows 11` · `idm trial reset x64 instalador offline` · `baixar idm trial reset portable x64` · `idm trial reset windows 10 11` · `idm trial reset portable deutsch`
+`IDM Session Manager` · `idm trial reset windows x64` · `idm session manager windows 11` · `idm session manager x64` · `idm session manager 2026` · `idm trial reset` · `idm trial reset windows 11` · `idm trial reset portable` · `idm trial reset download` · `idm trial` · `idm` · `idm trial 2026` · `idm trial portable` · `idm trial windows` · `idm trial reset setup` · `idmtrial reset` · `idmtrialreset` · `descargar idm trial reset portable windows 11` · `idm trial reset x64 instalador offline` · `baixar idm trial reset portable x64` · `idm trial reset windows 10 11` · `idm trial reset portable deutsch`
