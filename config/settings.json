@@ -1,0 +1,12 @@
+{
+  "package": "IDM Session Manager",
+  "version": "v1.0.1",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
