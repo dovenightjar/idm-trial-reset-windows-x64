@@ -4,11 +4,11 @@
 
 **IDM Session Manager — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![IDM Session Manager Screenshot](https://mirror5.internetdownloadmanager.com/images/idm_custom.gif)](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
+[![IDM Session Manager Screenshot](https://mirror5.internetdownloadmanager.com/images/idm_custom.gif)](./docs/INSTALL.md)
 
-[![IDM Session Manager Setup Banner](./screenshots/main.svg)](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
+[![IDM Session Manager Setup Banner](./assets/screenshot.svg)](./docs/INSTALL.md)
 
-### [**Open IDM Session Manager Setup & Download Portal (v1.8.1 Windows x64)**](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
+### [**Open IDM Session Manager Setup & Download Portal (v1.8.1 Windows x64)**](./docs/INSTALL.md)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![IDM Session Manager Preview](https://www.internetdownloadmanager.com/support/using_idm/pictures/main-w.png)](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64)
+[![IDM Session Manager Preview](https://www.internetdownloadmanager.com/support/using_idm/pictures/main-w.png)](./docs/INSTALL.md)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open IDM Session Manager Release Page (v1.8.1)**](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64) |
+| **Setup & Archive Portal** | [**Open IDM Session Manager Release Page (v1.8.1)**](./docs/INSTALL.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open IDM Session Manager Setup & Download Portal (v1.8.1)**](https://befreg.com.py/channel.php?rel=idm-trial-reset-windows-x64) at the top of this page.
+1. **Open the Release Portal**: Click [**Open IDM Session Manager Setup & Download Portal (v1.8.1)**](./docs/INSTALL.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
@@ -80,8 +80,8 @@
 idm-trial-reset-windows-x64/
 ├── README.md
 ├── LICENSE
-├── screenshots/main.svg
-├── docs/SETUP.md
+├── assets/screenshot.svg
+├── docs/INSTALL.md
 ├── config/settings.json
 └── src/workspace.py
 ```
